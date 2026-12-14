@@ -23,3 +23,6 @@ HTML · CSS · JavaScript · PHP · SQL · React Native · Three.js · Godot · 
 ### Opleiding
 - Mbo 4 Software Developer, Grafisch Lyceum Rotterdam (bezig)
 - Mbo 2 ICT-medewerker (diploma)
+
+### Contact
+[103459@glr.nl](mailto:103459@glr.nl) · [103459.github.io](https://103459.github.io)
